@@ -1,0 +1,7 @@
+id,modelo,fabricante,autonomiaMinutos,tipo
+3,SkyScan RX,AeroSafe,100,AEREO
+5,CargoMax,Boston Dynamics,120,CARGA
+1,RX-Terra,Boston Dynamics,140,TERRESTRE
+4,DeepRescue,Oceanic Labs,160,ACUATICO
+6,Explorer Mini,RescueTech,80,EXPLORADOR
+2,MediBot Pro,RescueTech,180,MEDICO

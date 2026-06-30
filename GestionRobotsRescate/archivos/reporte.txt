@@ -1,0 +1,39 @@
+REPORTE DE ROBOTS DE RESCATE
+----------------------------
+
+ID: 3
+Modelo: SkyScan RX
+Fabricante: AeroSafe
+Autonomía: 100 minutos
+Tipo: AEREO
+
+ID: 5
+Modelo: CargoMax
+Fabricante: Boston Dynamics
+Autonomía: 120 minutos
+Tipo: CARGA
+
+ID: 1
+Modelo: RX-Terra
+Fabricante: Boston Dynamics
+Autonomía: 140 minutos
+Tipo: TERRESTRE
+
+ID: 4
+Modelo: DeepRescue
+Fabricante: Oceanic Labs
+Autonomía: 160 minutos
+Tipo: ACUATICO
+
+ID: 6
+Modelo: Explorer Mini
+Fabricante: RescueTech
+Autonomía: 80 minutos
+Tipo: EXPLORADOR
+
+ID: 2
+Modelo: MediBot Pro
+Fabricante: RescueTech
+Autonomía: 180 minutos
+Tipo: MEDICO
+
